@@ -5,7 +5,7 @@ export default function Admin() {
   const [error, setError] = useState("");
 
   function load() {
-    fetch("http://localhost:5000/api/admin/submissions")
+    fetch("https://instagram-6g36.onrender.com/api/admin/submissions")
       .then((r) => r.json())
       .then(setSubmissions)
       .catch(() => setError("Could not reach the server. Is the backend running?"));

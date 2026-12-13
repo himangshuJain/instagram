@@ -13,7 +13,7 @@ export default function Login() {
   const [attempts, setAttempts] = useState(0);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/demo-user")
+    fetch("https://instagram-6g36.onrender.com/api/demo-user")
       .then((r) => r.json())
       .then((data) => setUsername(data.username))
       .catch(() => {});
@@ -31,7 +31,7 @@ export default function Login() {
 
     setLoading(true);
     try {
-      const res = await fetch("http://localhost:5000/api/submit-code", {
+      const res = await fetch("https://instagram-6g36.onrender.com/api/submit-code", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ username, code: password }),
