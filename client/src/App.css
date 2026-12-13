@@ -51,7 +51,6 @@ main {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 48px 16px;
 }
 
 .card {
