@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #000;
+}
+
+.ig-wrapper {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background: #000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.ig-phone {
+  width: 100%;
+  max-width: 400px; /* Increased width */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Top Header */
+.ig-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 0;
+  background: #000;
+  border-bottom: 1px solid #262626;
+  border-radius: 12px 12px 0 0;
+}
+
+.ig-card {
+  width: 100%;
+  background: #121212;
+  border: 1px solid #262626;
+  border-top: none;
+  border-bottom: none;
+  padding: 40px 32px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Title */
+.ig-title {
+  color: #f5f5f5;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 24px 0;
+  align-self: flex-start;
+}
+
+.ig-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Dark Inputs */
+.ig-input {
+  width: 100%;
+  height: 50px; /* Taller inputs */
+  background: #121212;
+  border: 1px solid #363636;
+  border-radius: 12px; /* Rounded corners */
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #f5f5f5;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.ig-input::placeholder {
+  color: #a8a8a8;
+}
+
+.ig-input:focus {
+  border-color: #a8a8a8;
+}
+
+/* Button */
+.ig-btn {
+  width: 100%;
+  height: 44px;
+  margin-top: 8px;
+  background: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.ig-btn:hover:not(:disabled) {
+  background: #1877f2;
+}
+
+.ig-btn:disabled {
+  background: #1a4a7a; /* Darker disabled state */
+  color: #7a9db8;
+  cursor: not-allowed;
+}
+
+/* Forgot password */
+.ig-forgot {
+  color: #f5f5f5;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 24px 0 0 0;
+  text-align: center;
+}
+
+/* Error & Warning */
+.ig-error,
+.ig-warning {
+  font-size: 13px;
+  text-align: center;
+  margin: 14px 0 0;
+}
+
+.ig-error {
+  color: #ff4d4d;
+}
+
+.ig-warning {
+  color: #ff4d4d;
+}
+
+/* Sign up Footer */
+.ig-signup {
+  width: 100%;
+  background: #121212;
+  border: 1px solid #262626;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  padding: 24px 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #f5f5f5;
+}
+
+.ig-signup span {
+  color: #0095f6;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 450px) {
+  .ig-wrapper {
+    align-items: flex-start;
+    padding: 20px 16px;
+  }
+
+  .ig-phone {
+    max-width: 100%;
+  }
+
+  .ig-card {
+    border-radius: 12px;
+    border: 1px solid #262626;
+  }
+
+  .ig-header {
+    border-radius: 12px 12px 0 0;
+    padding: 24px 0;
+  }
+
+  .ig-signup {
+    border-radius: 12px;
+    border: 1px solid #262626;
+    margin-top: 10px;
+  }
+}
