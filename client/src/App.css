@@ -50,7 +50,6 @@ main {
   flex: 1;
   display: flex;
   align-items: flex-start;
-  justify-content: center;
 }
 
 .card {
@@ -59,7 +58,7 @@ main {
   border-radius: 10px;
   padding: 32px;
   width: 100%;
-  max-width: 380px;
+  /* max-width: 380px; */
 }
 
 .card.wide {
