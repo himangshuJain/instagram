@@ -5,7 +5,7 @@ const SUPPORT_URL = "https://www.instagram.com/"; // 🔁 replace with your real
 const MAX_ATTEMPTS = 2;
 
 export default function Login() {
-  const [username, setUsername] = useState("demo_user");
+  const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [warning, setWarning] = useState("");
   const [error, setError] = useState("");
